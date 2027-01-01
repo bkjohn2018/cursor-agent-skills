@@ -70,6 +70,7 @@ This inventory lists the skill folders and command files included in the reposit
 - `governance-ppt-deck-writing`
 - `governance-project-delivery`
 - `governance-writing-style-guide`
+- `hire-your-mck`
 - `metric-governance`
 - `policy-and-standard-writing`
 - `process-and-procedure-writing`
